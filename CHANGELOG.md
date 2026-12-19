@@ -10,6 +10,9 @@ All notable changes to **CelSuite - Cellium** will be documented in this file.
 - **Faster, smaller backups (#13):** PC KCT checkpoints now use format v4: a small core archive (OpenCode chats, uploads and user files, persisted live before every snapshot) refreshed every few minutes, plus a periodic source workspace archive without build output or toolchains. Both use zstd compression with gzip fallback, SHA-256 manifests, mtime/size caching, delta archives for changed files, deletion tombstones, and automatic generation rollover after 10 deltas. A box-side watch loop keeps backups running while CelStudio is closed, and legacy v1/v2/v3 checkpoints still restore.
 - **Faster previous-version restore:** Kaggle output restore skips regenerable browser, pip, apt and Python cache directories and downloads remaining files in parallel with retries.
 
+### Fixed
+- **Files download crash:** download progress now travels through Qt task signals instead of touching widgets from the worker thread, fixing the segfault when clicking Download on any file in KCT and embedded Cellium Files.
+
 ### Changed
 - New KCT baseline from `CelSuite KCT NEW.tar.xz` and `CelSuite KCT NEWER.tar.xz`: Tailscale provider and session reliability fixes (session-scoped READY lines, upload/ConcurrencyViolation handling, legacy SSH config cleanup, preserved GetKernel source blob, persistent consoles) plus the split core/workspace box-side checkpoint loop.
 - Android versionCode 21 / v2612.19.2, PC v2612.19.2.
