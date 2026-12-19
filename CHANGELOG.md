@@ -2,6 +2,17 @@
 
 All notable changes to **CelSuite - Cellium** will be documented in this file.
 
+## [v2612.19.4] - 2026-12-19
+
+### Added
+- **Pocket OpenCode alerts on Android:** the box-side KCT bootstrap now follows OpenCode's local `/api/event` stream and prints one tiny `KOLAB_OPENCODE_ALERT` line when a task finishes, asks a question, needs tool permission, fails, is interrupted, or the Kaggle box ends.
+- **Low-data foreground watcher:** `KolabWatchService` keeps the existing Kaggle log stream open with a 300s long-poll, vibrates with distinct patterns per alert kind, posts a high-importance notification, and opens the Kolab tab when tapped. No PC is needed.
+- **Kolab switch:** new "Vibrate when OpenCode stops or asks" toggle in the Box card (default on) with notification permission prompt.
+
+### Changed
+- Android versionCode 23 / v2612.19.4, PC v2612.19.4.
+- Includes all v2612.19.3 features: AI-native keyless `/web` search (Exa, Tavily, Parallel, Firecrawl, TinyFish + Google News/Bing/DuckDuckGo), provider labels/diversity, and all v2612.19.2 KCT/backup/Files fixes.
+
 ## [v2612.19.3] - 2026-12-19
 
 ### Added
