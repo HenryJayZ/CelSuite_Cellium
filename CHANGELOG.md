@@ -1,6 +1,38 @@
 # Changelog
 
-All notable changes to **CelSuite — Cellium** will be documented in this file.
+All notable changes to **CelSuite - Cellium** will be documented in this file.
+
+## [v2612.19.0] - 2026-12-19
+
+### Added
+- **Kolab (KCT) merged into Cellium (PC + Android):** embedded KCT page with Dashboard, Session, Terminal, Files, Git, Chats, Quota and Settings; Android fifth Kolab tab with encrypted Kaggle refresh token, quota, box launch/stop, provider seeding and token-protected ttyd WebView OpenCode terminal.
+- **Arena Multi-AI Group Chat (PC):** 2-8 participants, streaming turns, pause/resume/stop, mid-conversation inject, saved arenas and JSON/Markdown export.
+- **Illume Studio (PC):** Kaggle GPU, Pollinations, AI Horde, HuggingFace, OpenAI and Custom image providers with prompt enhancement, sticky styles, batch/seed and local gallery.
+- **252-Provider Catalog & Live Model Fetch:** searchable/category browser, keyless providers, Google/Anthropic pagination and Ollama fallback.
+- **Web Tools, Templates & Backup:** parallel web search, URL reader, Wikimedia image search, `/web` and `/url` commands, editable slash templates and full JSON backup/restore.
+- **Android Terminal Helper:** floating mini text box with Insert/Send and quick keys (Ctrl+Left/Right, Delete, Home, End, Tab, Esc, arrows, Ctrl+C); Kolab tab can be hidden in Settings > System.
+
+### Changed
+- **KCT UX:** draggable collapsible Fullscreen/Fill controls (`>` compact / `<` expand), draggable floating hamburger menu, terminal zoom shortcuts (Ctrl+= / Ctrl+- / Ctrl+0), vertical informative Box Vitals cards, animated toggle switches for every checkbox, "Focus" renamed to "Fullscreen".
+- **PC + Android version:** both bumped to **v2612.19.0** (Android versionCode 19).
+- **Cleanup:** removed em/en dashes from the app source; Recent Chats searches full message content.
+- **Merged release notes:** all useful text from releases `v2611.21.0` and `v2610.09.0` is preserved below.
+
+### Preserved from v2611.21.0 & v2610.09.0
+- **Official CelSuite Ecosystem Release:** Full rebrand to `HenryJayZ.CelSuite.Cellium`.
+- **1,520 Dot-Matrix Expressions:** 760 Female + 760 Male animations with real-time synchronized blinking and 10 modifier styles.
+- **Deep Reasoning Engine:** Collapsible ` thinking` token accordion cards.
+- **CelAS Live Voice Companion:** Fullscreen voice calls with real-time mic-energy metering.
+- **11 Cloud & Local AI Engines:** Google Gemini, Groq, DeepSeek, Cerebras, OpenRouter, SambaNova, Mistral, Together AI, Fireworks AI, SiliconFlow, plus local GGUF offline mode.
+- **Glassmorphism Transparency Fix:** 100% transparent chat viewport eliminating black boxes.
+- **Desktop Companion (Pet Mode):** Always-on-top, frameless desktop avatar.
+- **Native Android Client:** Finished Kotlin application with offline Gradle packaging, Live call mode and avatar studio.
+- **Symmetrical Eye Physics:** Synchronized eye dilation and jitter with deterministic mirrored sine wave math.
+- **TTS Backtick Word Stripping:** Fixed regex bug that deleted words inside code backticks.
+
+### Fixed
+- `//kaggle/working/...` breadcrumb double-slash bug and missing-folder fallback on recycled boxes.
+- Friendly stale-tunnel recycle message instead of a traceback when the old tunnel hostname has expired.
 
 ## [v2610.09.0] - 2026-10-09
 

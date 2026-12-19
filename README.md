@@ -2,11 +2,11 @@
 
 <img src="icon.webp" alt="CelSuite Logo" width="130" height="130" />
 
-# CelSuite — Cellium
+# CelSuite - Cellium
 
 **Offline Local LLM Studio, Desktop Voice Companion & Multi-Model Orchestrator with 1,520 Procedural Dot-Matrix Expressions.**
 
-[![Release](https://img.shields.io/github/v/release/HenryCarm/CelSuite_Cellium?style=for-the-badge&color=9333ea)](https://github.com/HenryCarm/CelSuite_Cellium/releases/latest)
+[![Release](https://img.shields.io/github/v/release/HenryJayZ/CelSuite_Cellium?style=for-the-badge&color=9333ea)](https://github.com/HenryJayZ/CelSuite_Cellium/releases/latest)
 [![Platform](https://img.shields.io/badge/Platform-Android%20%7C%20Windows%20%7C%20Linux-blue?style=for-the-badge)](#-downloads--releases)
 [![GUI](https://img.shields.io/badge/GUI-PySide6%20LGPL-success?style=for-the-badge)](https://www.qt.io/qt-for-python)
 [![Android](https://img.shields.io/badge/Android-Kotlin%20Native-orange?style=for-the-badge)](https://developer.android.com/kotlin)
@@ -24,19 +24,19 @@
 
 ## 🌟 Overview
 
-**CelSuite — Cellium** is an offline-first, private AI assistant and desktop companion that combines the power of modern Large Language Models with a living, expressive procedural dot-matrix avatar. Engineered for both high-end workstations and low-power laptops, Cellium seamlessly bridges cloud intelligence (Gemini, Groq, DeepSeek, Cerebras, OpenRouter) and local offline inference (`llama.cpp` GGUF) with zero telemetry and zero cloud lock-in.
+**CelSuite - Cellium** is an offline-first, private AI assistant and desktop companion that combines the power of modern Large Language Models with a living, expressive procedural dot-matrix avatar. Engineered for both high-end workstations and low-power laptops, Cellium bridges cloud intelligence (Gemini, Groq, DeepSeek, Cerebras, OpenRouter, Pollinations, HuggingFace, OpenAI and 250+ providers) and local offline inference (`llama.cpp` GGUF) with zero telemetry and zero cloud lock-in.
 
 ---
 
 ## 📦 Downloads & Releases
 
-All desktop packages and mobile clients are built automatically in the cloud via GitHub Actions.
+All desktop packages and mobile clients are published on the Releases tab. Source code lives separately at [HenryJayZ/CelSuite_Cellium_Source_Code](https://github.com/HenryJayZ/CelSuite_Cellium_Source_Code).
 
-👉 **[Download the Latest Release (v2610.09.0)](https://github.com/HenryCarm/CelSuite_Cellium/releases/latest)**
+👉 **[Download the Latest Release (v2612.19.0)](https://github.com/HenryJayZ/CelSuite_Cellium/releases/latest)**
 
 | Platform | Edition | Format | Compression | Description |
 | :--- | :--- | :--- | :--- | :--- |
-| 📱 **Android** | Native Kotlin Client | `.apk` | Universal APK | Full mobile chat, Live Call, 1,520 expression avatar studio |
+| 📱 **Android** | Native Kotlin Client | `.apk` | Arm64 release | Full mobile chat, Live Call, Avatar Studio, Kolab (KCT) Kaggle box + OpenCode terminal |
 | 🪟 **Windows** | Standalone Folder | `.7z` | Ultra LZMA2 | Maximum compression archive for Windows 10/11 |
 | 🪟 **Windows** | Standalone Folder | `.zip` | Standard Deflate | Instant extraction folder with native MSVC runtime |
 | 🪟 **Windows** | Portable Single-File | `.exe` | Portable Onefile | Zero-install standalone executable |
@@ -44,17 +44,23 @@ All desktop packages and mobile clients are built automatically in the cloud via
 | 🐧 **Linux** | Standalone Folder | `.zip` | Standard Deflate | Standard portable distribution folder |
 | 🐧 **Linux** | Portable Single-File | `.bin` | Portable Onefile | `chmod +x` and launch directly |
 
+Current attached Android release: `Cel.Cellium-v2612.19.0-release.apk` (versionCode 19).
+
 ---
 
 ## ✨ Key Features
 
-- 🌀 **1,520 Procedural Dot-Matrix Expressions:** 760 Female + 760 Male animations with real-time synchronized blinking, eye tracking, and emotional reactions across 10 modifier styles.
-- 📞 **CelAS Live Voice Companion:** Full-screen voice calls with real-time mic-energy metering (VAD), live transcripts, and animated avatar mouth synchronization.
-- 🧠 **Collapsible Reasoning Accordions:** Dynamic `<think>` token extraction with interactive 1-click folding cards that keep chat histories neat and readable.
-- 🌐 **Unified Multi-Provider Cloud Hub:** First-class support for 11 providers (Google Gemini, Groq, DeepSeek, Cerebras, OpenRouter, SambaNova, Mistral, Together AI, Fireworks AI, SiliconFlow, and Custom OpenAI endpoints).
-- 📁 **Offline GGUF Beast Mode:** Run local language models completely offline with zero internet access, customizable GPU layers, context windows, and thread allocation.
-- 🐾 **Floating Desktop Companion (Pet Mode):** Always-on-top, frameless desktop avatar that stays on your screen, reacts to your typing, and displays speech bubbles.
-- 🎨 **Liquid Glass Aesthetics:** Production-grade glassmorphism, dynamic wallpaper tinting, neon glow dividers, and custom typography.
+- ☁ **Kolab (KCT) Kaggle Cloud Box:** Launch or attach a private Kaggle box with OpenCode in tmux, quota, files, git, chats and live box vitals. On Android: encrypted Kaggle refresh token, provider seeding and a token-protected ttyd WebView terminal with a floating typing helper and quick keys.
+- 🎭 **Arena Multi-AI Group Chat:** 2-8 AIs debate, brainstorm and build on each other with pause/resume/stop, mid-chat injection, saved arenas and JSON/Markdown export.
+- 🎨 **Illume Studio:** Multi-provider image generation (Kaggle GPU, Pollinations, AI Horde, HuggingFace, OpenAI, Custom) with prompt enhancement, sticky styles, batch/seed and a local gallery.
+- 🌐 **252-Provider Hub:** Searchable catalog with category filters, keyless providers, key-first live model fetching and Google/Anthropic pagination.
+- 🕸 **Web Tools & Templates:** Parallel web search, URL reader, `/web` & `/url` commands, editable slash prompt templates and full JSON backup/restore.
+- 🌀 **1,520 Procedural Dot-Matrix Expressions:** 760 Female + 760 Male animations with real-time synchronized blinking, eye tracking and emotional reactions across 10 modifier styles.
+- 📞 **CelAS Live Voice Companion:** Full-screen voice calls with real-time mic-energy metering (VAD), live transcripts and animated avatar mouth synchronization.
+- 🧠 **Collapsible Reasoning Accordions:** Dynamic ` thinking` token extraction with interactive 1-click folding cards.
+- 📁 **Offline GGUF Beast Mode:** Run local language models completely offline with zero internet access, customizable GPU layers, context windows and thread allocation.
+- 🐾 **Floating Desktop Companion (Pet Mode):** Always-on-top, frameless desktop avatar that reacts to typing and displays speech bubbles.
+- 🎨 **Liquid Glass Aesthetics:** Production-grade glassmorphism, dynamic wallpaper tinting, neon glow dividers and custom typography.
 - 🛡️ **LGPL Compliance:** Built on PySide6 (The Qt Company official LGPL framework).
 
 ---
@@ -63,16 +69,16 @@ All desktop packages and mobile clients are built automatically in the cloud via
 
 ```
 User Voice / Text Input                       Cellium Core Engine
-       │                                                 │
-       ├──── Mic-Energy VAD / Speech-to-Text ───────────>│  (Whisper / Web STT)
-       │                                                 │
-       │<─── Model Dispatch & Stream Handler ────────────┤  (Cloud API / Local GGUF)
-       │                                                 │
-       ├──── First-Line Mood Contract Extraction ───────>│  (Avatar Reacts Instantly)
-       │                                                 │
-       ├──── Thought Tag Parser (<think>...</think>) ───>│  (Collapsible Cards)
-       │                                                 │
-       └──── Text-to-Speech & Phoneme Sync ─────────────>│  (Kokoro / Neural TTS)
+       |                                                 |
+       +---- Mic-Energy VAD / Speech-to-Text ---------->|  (Whisper / Web STT)
+       |                                                 |
+       |<--- Model Dispatch & Stream Handler ------------|  (Cloud API / Local GGUF)
+       |                                                 |
+       +---- First-Line Mood Contract Extraction ------->|  (Avatar Reacts Instantly)
+       |                                                 |
+       +---- Thought Tag Parser ( thinking...</think>) -->|  (Collapsible Cards)
+       |                                                 |
+       +---- Text-to-Speech & Phoneme Sync ------------->|  (Kokoro / Neural TTS)
 ```
 
 ---
@@ -80,12 +86,12 @@ User Voice / Text Input                       Cellium Core Engine
 ## 🛠️ Quick Setup
 
 ### 📱 Android Setup:
-1. Download `HenryJayZ.CelSuite.Cellium-v2610.09.0.apk` from the Releases page.
+1. Download `Cel.Cellium-v2612.19.0-release.apk` from the Releases page.
 2. Install the APK on your device (grant microphone and overlay permissions).
 3. Enter your API key in **Model Hub** or message `/key <gemini_api_key>` in chat.
 
 ### 💻 PC Setup (Windows / Linux):
-1. Download and extract `CelSuite_Cellium-Windows-Standalone.7z` or `CelSuite_Cellium-Linux-Standalone.7z`.
+1. Download and extract the latest Windows or Linux build from the Releases page.
 2. Launch `Cellium.exe` (Windows) or `./Cellium` (Linux).
 3. Chat, customize your avatar, or switch to Live Call mode.
 
@@ -99,7 +105,7 @@ See [CHANGELOG.md](CHANGELOG.md) for full version history and release notes.
 
 ## 📄 License
 
-Distributed under the MIT License. See `LICENSE` for more information.
+Distributed under the MIT License. See [LICENSE](LICENSE) for more information.
 
 ---
 
@@ -107,6 +113,6 @@ Distributed under the MIT License. See `LICENSE` for more information.
 
 <img src="banner_footer.webp" alt="CelSuite Cellium Footer" width="100%" style="border-radius: 14px; max-width: 820px;" />
 
-<sub>Part of the <b>CelSuite</b> ecosystem — programs you didn't know you needed. Built with ❤️ by HenryJayz.</sub>
+<sub>Part of the <b>CelSuite</b> ecosystem - programs you didn't know you needed. Built with love by HenryJayz.</sub>
 
 </div>
