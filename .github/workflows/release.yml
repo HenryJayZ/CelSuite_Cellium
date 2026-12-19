@@ -30,7 +30,7 @@ jobs:
           make_latest: true
           body: |
             <div align="center">
-            <img src="https://raw.githubusercontent.com/HenryJayZ/CelSuite_Cellium/main/banner.webp?v=2612.19.0" alt="CelSuite Cellium Banner" width="100%" style="border-radius: 12px; max-width: 850px;" />
+            <img src="https://raw.githubusercontent.com/HenryJayZ/CelSuite_Cellium/${{ github.sha }}/banner.webp" alt="CelSuite Cellium Banner" width="100%" style="border-radius: 12px; max-width: 850px;" />
 
             # CelSuite - Cellium ${{ github.event.inputs.tag_name != '' && github.event.inputs.tag_name || github.ref_name }}
 
@@ -81,7 +81,7 @@ jobs:
             ---
 
             <div align="center">
-            <img src="https://raw.githubusercontent.com/HenryJayZ/CelSuite_Cellium/main/banner_footer.webp?v=2612.19.0" alt="CelSuite Cellium Footer" width="100%" style="border-radius: 14px; max-width: 850px;" />
+            <img src="https://raw.githubusercontent.com/HenryJayZ/CelSuite_Cellium/${{ github.sha }}/banner_footer.webp" alt="CelSuite Cellium Footer" width="100%" style="border-radius: 14px; max-width: 850px;" />
 
             <br>
 
