@@ -1,9 +1,6 @@
 name: CelSuite Cellium Multi-Platform Release
 
 on:
-  push:
-    tags:
-      - 'v*'
   workflow_dispatch:
     inputs:
       tag_name:
