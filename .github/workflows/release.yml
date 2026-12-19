@@ -9,7 +9,7 @@ on:
       tag_name:
         description: 'Release Tag (e.g. v2610.09.0)'
         required: true
-        default: 'v2612.19.0'
+        default: 'v2612.19.1'
 
 permissions:
   contents: write
@@ -44,7 +44,7 @@ jobs:
 
             | Platform | Edition | Format | Description |
             | :--- | :--- | :--- | :--- |
-            | 📱 **Android** | Native Kotlin Client | `.apk` | Arm64 release APK with Kolab (KCT), Arena, Illume, Live Voice & Avatar Studio |
+            | 📱 **Android** | Native Kotlin Client | `.apk` | 4 ABI split APKs (arm64-v8a, armeabi-v7a, x86_64, x86) with Kolab (KCT), Arena, Illume, Live Voice & Avatar Studio |
             | 🪟 **Windows** | Standalone Folder | `.7z` | Ultra LZMA2 compressed package for Windows 10/11 |
             | 🪟 **Windows** | Portable Single-File | `.exe` | Portable Onefile instant executable |
             | 🐧 **Linux** | Standalone Folder | `.7z` | Ultra LZMA2 compressed folder with Qt & ONNX libraries |
@@ -54,7 +54,7 @@ jobs:
 
             ---
 
-            ### ✨ What's New in v2612.19.0:
+            ### ✨ What's New in v2612.19.1:
             - ☁ **Kolab (KCT) merged into Cellium:** embedded KCT page on PC (Dashboard, Session, Terminal, Files, Git, Chats, Quota, Settings) and a fifth Kolab tab on Android with encrypted Kaggle refresh token, quota, box launch/stop, provider seeding and token-protected ttyd WebView OpenCode terminal.
             - 🎛️ **KCT UX upgrades:** draggable collapsible Fullscreen/Fill controls (`>` compact / `<` expand), draggable floating hamburger page menu, terminal zoom shortcuts (Ctrl+= / Ctrl+- / Ctrl+0), vertical informative Box Vitals cards, animated toggle switches for every checkbox, "Focus" renamed to "Fullscreen", breadcrumb double-slash fix and friendly dead-tunnel recycle handling.
             - 📱 **Android terminal helper:** floating mini text box with Insert/Send plus quick keys (Ctrl+Left/Right, Delete, Home, End, Tab, Esc, arrows, Ctrl+C) to fix mobile keyboard shortcuts; Kolab tab can be hidden in Settings > System for non-Kaggle users.
@@ -62,7 +62,7 @@ jobs:
             - 🎨 **Illume Studio on PC:** Kaggle GPU + Pollinations + AI Horde + HuggingFace + OpenAI + Custom providers, prompt enhancement, sticky styles, batch/seed and local gallery with Open/Copy/Send-to-Chat/Delete.
             - 🌐 **252-provider catalog and live model fetching:** searchable/category browser, keyless Pollinations/AI Horde/local endpoints, Google + Anthropic pagination and Ollama fallback.
             - 🕸 **Web tools + templates + backup:** parallel Google News/Bing/DuckDuckGo search, URL reader, Wikimedia image search, `/web` and `/url` commands, `/compact` plus editable slash templates, and full portable JSON backup/restore with optional API keys.
-            - 🧹 **Polish:** removed all em/en dashes from the app source, added full-text Recent Chats search, and bumped PC + Android to **v2612.19.0**.
+            - 🧹 **Polish:** removed all em/en dashes from the app source, added full-text Recent Chats search, and bumped PC + Android to **v2612.19.1**.
 
             ---
 

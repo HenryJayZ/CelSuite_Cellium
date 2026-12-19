@@ -32,11 +32,11 @@
 
 All desktop packages and mobile clients are published on the Releases tab. Source code lives separately at [HenryJayZ/CelSuite_Cellium_Source_Code](https://github.com/HenryJayZ/CelSuite_Cellium_Source_Code).
 
-👉 **[Download the Latest Release (v2612.19.0)](https://github.com/HenryJayZ/CelSuite_Cellium/releases/latest)**
+👉 **[Download the Latest Release (v2612.19.1)](https://github.com/HenryJayZ/CelSuite_Cellium/releases/latest)**
 
 | Platform | Edition | Format | Compression | Description |
 | :--- | :--- | :--- | :--- | :--- |
-| 📱 **Android** | Native Kotlin Client | `.apk` | Arm64 release | Full mobile chat, Live Call, Avatar Studio, Kolab (KCT) Kaggle box + OpenCode terminal |
+| 📱 **Android** | Native Kotlin Client | `.apk` | 4 ABI splits | Full mobile chat, Live Call, Avatar Studio, Kolab (KCT) Kaggle box + OpenCode terminal |
 | 🪟 **Windows** | Standalone Folder | `.7z` | Ultra LZMA2 | Maximum compression archive for Windows 10/11 |
 | 🪟 **Windows** | Standalone Folder | `.zip` | Standard Deflate | Instant extraction folder with native MSVC runtime |
 | 🪟 **Windows** | Portable Single-File | `.exe` | Portable Onefile | Zero-install standalone executable |
@@ -44,7 +44,7 @@ All desktop packages and mobile clients are published on the Releases tab. Sourc
 | 🐧 **Linux** | Standalone Folder | `.zip` | Standard Deflate | Standard portable distribution folder |
 | 🐧 **Linux** | Portable Single-File | `.bin` | Portable Onefile | `chmod +x` and launch directly |
 
-Current attached Android release: `Cel.Cellium-v2612.19.0-release.apk` (versionCode 19).
+Current attached Android release: `v2612.19.1` split APKs for `arm64-v8a`, `armeabi-v7a`, `x86_64` and `x86` (versionCode 20).
 
 ---
 
@@ -53,7 +53,7 @@ Current attached Android release: `Cel.Cellium-v2612.19.0-release.apk` (versionC
 - ☁ **Kolab (KCT) Kaggle Cloud Box:** Launch or attach a private Kaggle box with OpenCode in tmux, quota, files, git, chats and live box vitals. On Android: encrypted Kaggle refresh token, provider seeding and a token-protected ttyd WebView terminal with a floating typing helper and quick keys.
 - 🎭 **Arena Multi-AI Group Chat:** 2-8 AIs debate, brainstorm and build on each other with pause/resume/stop, mid-chat injection, saved arenas and JSON/Markdown export.
 - 🎨 **Illume Studio:** Multi-provider image generation (Kaggle GPU, Pollinations, AI Horde, HuggingFace, OpenAI, Custom) with prompt enhancement, sticky styles, batch/seed and a local gallery.
-- 🌐 **252-Provider Hub:** Searchable catalog with category filters, keyless providers, key-first live model fetching and Google/Anthropic pagination.
+- 🌐 **255-Provider Hub:** Searchable catalog with category filters, keyless providers, key-first live model fetching and Google/Anthropic pagination.
 - 🕸 **Web Tools & Templates:** Parallel web search, URL reader, `/web` & `/url` commands, editable slash prompt templates and full JSON backup/restore.
 - 🌀 **1,520 Procedural Dot-Matrix Expressions:** 760 Female + 760 Male animations with real-time synchronized blinking, eye tracking and emotional reactions across 10 modifier styles.
 - 📞 **CelAS Live Voice Companion:** Full-screen voice calls with real-time mic-energy metering (VAD), live transcripts and animated avatar mouth synchronization.
@@ -86,7 +86,7 @@ User Voice / Text Input                       Cellium Core Engine
 ## 🛠️ Quick Setup
 
 ### 📱 Android Setup:
-1. Download `Cel.Cellium-v2612.19.0-release.apk` from the Releases page.
+1. Download the APK matching your phone ABI (`arm64-v8a` for most modern phones) from the Releases page.
 2. Install the APK on your device (grant microphone and overlay permissions).
 3. Enter your API key in **Model Hub** or message `/key <gemini_api_key>` in chat.
 

@@ -2,6 +2,25 @@
 
 All notable changes to **CelSuite - Cellium** will be documented in this file.
 
+## [v2612.19.1] - 2026-12-19
+
+### Added
+- **Automatic memories:** the AI can now decide when to save a short plain-text note about you, without persona or roleplay.
+- **Illume render queue:** queue multiple image prompts while earlier renders finish in the background.
+- **Kaggle account sign-in:** one-tap browser sign-in for Kolab and Illume Kaggle image generation, with legacy JSON import still available.
+- **More providers:** added SandBase, ChatAnywhere, Amazon Nova, Sarvam AI, Z.AI, Kilo Gateway and OVHcloud AI Endpoints for 255 total providers, plus a Get API Key shortcut.
+- **Reactive Live Mode smoke:** a physics-driven aurora smoke layer at the bottom of Live Mode moves with volume, tone and pitch.
+- **Setup replay:** Settings > System now includes Redo Setup Screen.
+
+### Changed
+- Default Cel is now Female, with animated expression previews during setup.
+- Provider browser is more compact and collapses the active model picker.
+- Live Mode Auto requests microphone permission right away on first open.
+- Auto model picking pings available models and chooses a working one, fixing stale free-provider aliases.
+- PC KCT notifications animate away when clicked.
+- Google Sign-In errors now show the APK signing fingerprint and direct Firebase setup shortcuts so synced chats stay safe in the cloud.
+- Android versionCode 20 / v2612.19.1.
+
 ## [v2612.19.0] - 2026-12-19
 
 ### Added
