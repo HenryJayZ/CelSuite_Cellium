@@ -32,7 +32,7 @@
 
 All desktop packages and mobile clients are published on the Releases tab. Source code lives separately at [HenryJayZ/CelSuite_Cellium_Source_Code](https://github.com/HenryJayZ/CelSuite_Cellium_Source_Code).
 
-👉 **[Download the Latest Release (v2612.19.2)](https://github.com/HenryJayZ/CelSuite_Cellium/releases/latest)**
+👉 **[Download the Latest Release (v2612.19.3)](https://github.com/HenryJayZ/CelSuite_Cellium/releases/latest)**
 
 | Platform | Edition | Format | Compression | Description |
 | :--- | :--- | :--- | :--- | :--- |
@@ -44,13 +44,14 @@ All desktop packages and mobile clients are published on the Releases tab. Sourc
 | 🐧 **Linux** | Standalone Folder | `.zip` | Standard Deflate | Standard portable distribution folder |
 | 🐧 **Linux** | Portable Single-File | `.bin` | Portable Onefile | `chmod +x` and launch directly |
 
-Current attached Android release: `v2612.19.2` split APKs for `arm64-v8a`, `armeabi-v7a`, `x86_64` and `x86` (versionCode 21).
+Current attached Android release: `v2612.19.3` split APKs for `arm64-v8a`, `armeabi-v7a`, `x86_64` and `x86` (versionCode 22).
 
 ---
 
 ## ✨ Key Features
 
 - ☁ **Kolab (KCT) Kaggle Cloud Box:** Launch or attach a private Kaggle box with OpenCode in tmux, quota, files, git, chats and live box vitals. Cloudflare Quick Tunnel and Tailscale account tunnel (PC userspace SSH + Android Tailscale Funnel bridge) with browser sign-in, sshx/Pinggy fallbacks, and faster split core/workspace incremental zstd checkpoints with a box-side watch loop. On Android: encrypted Kaggle refresh token, provider seeding, chat persistence mirroring, tunnel selector, and a token-protected ttyd WebView terminal with a floating typing helper and quick keys.
+- 🌐 **AI-Native `/web` Search (PC + Android):** keyless Exa, Tavily, Parallel, Firecrawl and TinyFish results merged, deduplicated, ranked and labeled alongside Google News, Bing RSS and DuckDuckGo, with guaranteed provider diversity and optional API-key env overrides.
 - 🎭 **Arena Multi-AI Group Chat:** 2-8 AIs debate, brainstorm and build on each other with pause/resume/stop, mid-chat injection, saved arenas and JSON/Markdown export.
 - 🎨 **Illume Studio:** Multi-provider image generation (Kaggle GPU, Pollinations, AI Horde, HuggingFace, OpenAI, Custom) with prompt enhancement, sticky styles, batch/seed and a local gallery.
 - 🌐 **255-Provider Hub:** Searchable catalog with category filters, keyless providers, key-first live model fetching and Google/Anthropic pagination.

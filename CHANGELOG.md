@@ -2,6 +2,17 @@
 
 All notable changes to **CelSuite - Cellium** will be documented in this file.
 
+## [v2612.19.3] - 2026-12-19
+
+### Added
+- **AI-native `/web` search on PC and Android:** `/web <query>` and the agent `web_search` tool now query Exa, Tavily, Parallel, Firecrawl and TinyFish in parallel with Google News RSS, Bing RSS and DuckDuckGo HTML. All five work keyless by default, optional `EXA_API_KEY`, `TAVILY_API_KEY`, `PARALLEL_API_KEY`, `FIRECRAWL_API_KEY` and `TINYFISH_API_KEY` environment variables enable keyed modes, and every result is merged, deduplicated, ranked and labeled with its provider.
+- **Provider diversity:** default 8-result `/web` responses keep at least one result from each working AI provider and fill remaining slots from the ranked classic feeds.
+- **Google Sign-In fingerprints:** the release signing SHA-1 and SHA-256 certificates are registered on the Firebase Android app `CelSuite.HenryJayz.Cellium` in project `gen-lang-client-0800491668`.
+
+### Changed
+- Android versionCode 22 / v2612.19.3, PC v2612.19.3.
+- Includes all v2612.19.2 features and fixes: newest KCT baseline, mobile Tailscale parity, split incremental checkpoints, faster restore and thread-safe Files downloads.
+
 ## [v2612.19.2] - 2026-12-19
 
 ### Added
