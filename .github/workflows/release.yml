@@ -9,7 +9,7 @@ on:
       tag_name:
         description: 'Release Tag (e.g. v2610.09.0)'
         required: true
-        default: 'v2610.09.0'
+        default: 'v2612.19.0'
 
 permissions:
   contents: write
@@ -30,9 +30,9 @@ jobs:
           make_latest: true
           body: |
             <div align="center">
-            <img src="https://raw.githubusercontent.com/HenryCarm/CelSuite_Cellium/main/banner.webp" alt="CelSuite Cellium Banner" width="100%" style="border-radius: 12px; max-width: 850px;" />
+            <img src="https://raw.githubusercontent.com/HenryJayZ/CelSuite_Cellium/main/banner.webp" alt="CelSuite Cellium Banner" width="100%" style="border-radius: 12px; max-width: 850px;" />
 
-            # CelSuite — Cellium ${{ github.event.inputs.tag_name != '' && github.event.inputs.tag_name || github.ref_name }}
+            # CelSuite - Cellium ${{ github.event.inputs.tag_name != '' && github.event.inputs.tag_name || github.ref_name }}
 
             *Offline Local LLM Studio, Desktop Voice Companion & Multi-Model Orchestrator with 1,520 Procedural Dot-Matrix Expressions.*
 
@@ -44,24 +44,49 @@ jobs:
 
             | Platform | Edition | Format | Description |
             | :--- | :--- | :--- | :--- |
-            | 📱 **Android** | Native Kotlin Client | `.apk` | Universal mobile client with 1,520 avatar studio & Live calls |
+            | 📱 **Android** | Native Kotlin Client | `.apk` | Arm64 release APK with Kolab (KCT), Arena, Illume, Live Voice & Avatar Studio |
             | 🪟 **Windows** | Standalone Folder | `.7z` | Ultra LZMA2 compressed package for Windows 10/11 |
             | 🪟 **Windows** | Portable Single-File | `.exe` | Portable Onefile instant executable |
             | 🐧 **Linux** | Standalone Folder | `.7z` | Ultra LZMA2 compressed folder with Qt & ONNX libraries |
             | 🐧 **Linux** | Portable Single-File | `.bin` | Single executable (`chmod +x` and launch) |
 
+            **Release assets:** see the files attached to this release (Android APK and platform packages when built).
+
             ---
 
-            ### ✨ What's New in This Release:
+            ### ✨ What's New in v2612.19.0:
+            - ☁ **Kolab (KCT) merged into Cellium:** embedded KCT page on PC (Dashboard, Session, Terminal, Files, Git, Chats, Quota, Settings) and a fifth Kolab tab on Android with encrypted Kaggle refresh token, quota, box launch/stop, provider seeding and token-protected ttyd WebView OpenCode terminal.
+            - 🎛️ **KCT UX upgrades:** draggable collapsible Fullscreen/Fill controls (`>` compact / `<` expand), draggable floating hamburger page menu, terminal zoom shortcuts (Ctrl+= / Ctrl+- / Ctrl+0), vertical informative Box Vitals cards, animated toggle switches for every checkbox, "Focus" renamed to "Fullscreen", breadcrumb double-slash fix and friendly dead-tunnel recycle handling.
+            - 📱 **Android terminal helper:** floating mini text box with Insert/Send plus quick keys (Ctrl+Left/Right, Delete, Home, End, Tab, Esc, arrows, Ctrl+C) to fix mobile keyboard shortcuts; Kolab tab can be hidden in Settings > System for non-Kaggle users.
+            - 🎭 **Arena Multi-AI Group Chat on PC:** 2-8 participants, streaming turns, pause/resume/stop, message injection, saved arenas and JSON/Markdown export.
+            - 🎨 **Illume Studio on PC:** Kaggle GPU + Pollinations + AI Horde + HuggingFace + OpenAI + Custom providers, prompt enhancement, sticky styles, batch/seed and local gallery with Open/Copy/Send-to-Chat/Delete.
+            - 🌐 **252-provider catalog and live model fetching:** searchable/category browser, keyless Pollinations/AI Horde/local endpoints, Google + Anthropic pagination and Ollama fallback.
+            - 🕸 **Web tools + templates + backup:** parallel Google News/Bing/DuckDuckGo search, URL reader, Wikimedia image search, `/web` and `/url` commands, `/compact` plus editable slash templates, and full portable JSON backup/restore with optional API keys.
+            - 🧹 **Polish:** removed all em/en dashes from the app source, added full-text Recent Chats search, and bumped PC + Android to **v2612.19.0**.
+
+            ---
+
+            ### 🧬 Preserved from v2611.21.0 & v2610.09.0:
             - 🏷️ **Official CelSuite Ecosystem Release:** Full rebrand to `HenryJayZ.CelSuite.Cellium`.
             - 🌀 **1,520 Dot-Matrix Expressions:** 760 Female + 760 Male animations with real-time synchronized blinking and 10 modifier styles.
-            - 🧠 **Deep Reasoning Engine:** Collapsible `<think>` token accordion cards.
+            - 🧠 **Deep Reasoning Engine:** Collapsible ` thinking` token accordion cards.
             - 📞 **CelAS Live Voice Companion:** Fullscreen voice calls with real-time mic-energy metering.
             - 🌐 **11 Cloud & Local AI Engines:** Google Gemini, Groq, DeepSeek, Cerebras, OpenRouter, SambaNova, Mistral, Together AI, Fireworks AI, SiliconFlow, plus local GGUF offline mode.
             - 🖤 **Glassmorphism Transparency Fix:** 100% transparent chat viewport eliminating black boxes.
+            - 🐾 **Desktop Companion (Pet Mode):** Always-on-top, frameless desktop avatar that stays on screen, reacts to typing, and shows speech bubbles.
+            - 📱 **Native Android Client:** Finished Kotlin application with offline Gradle packaging, Live call mode and complete avatar studio.
+            - 👁️ **Symmetrical Eye Physics:** Synchronized eye dilation and jitter with deterministic mirrored sine wave math.
+            - 🔊 **TTS Backtick Word Stripping:** Fixed regex bug that deleted words inside code backticks.
 
             ---
-            *Built automatically with ❤️ by GitHub Actions Cloud CI/CD.*
+
+            <div align="center">
+            <img src="https://raw.githubusercontent.com/HenryJayZ/CelSuite_Cellium/main/banner_footer.webp" alt="CelSuite Cellium Footer" width="100%" style="border-radius: 14px; max-width: 850px;" />
+
+            <br>
+
+            <sub>Part of the <b>CelSuite</b> ecosystem - programs you didn't know you needed. Built with love by HenryJayz.</sub>
+            </div>
           files: |
             dist/*.apk
             dist/*.7z
