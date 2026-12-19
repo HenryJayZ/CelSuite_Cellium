@@ -7,11 +7,11 @@ All notable changes to **CelSuite - Cellium** will be documented in this file.
 ### Added
 - **Mobile Tailscale tunnel:** Android Kolab now offers a Cloudflare / Tailscale tunnel selector, Tailscale account sign-in in the browser, and Tailscale Funnel bridge fallback when Cloudflare Quick Tunnels fail. Cloudflare and Tailscale URLs are probed before the box reports ready.
 - **Mobile chat persistence:** Android Kolab now mirrors OpenCode chats and state into `/kaggle/working` every two minutes and before exit, so Kaggle saves them with the box output.
-- **Incremental compressed backups (#13):** PC KCT checkpoints now use a v3 manifest plus full base and delta archives, zstd compression with gzip fallback, SHA-256 content hashing with an mtime/size cache, deletion tombstones, and automatic generation rollover after 10 deltas. Legacy v2 checkpoints still restore.
+- **Faster, smaller backups (#13):** PC KCT checkpoints now use format v4: a small core archive (OpenCode chats, uploads and user files, persisted live before every snapshot) refreshed every few minutes, plus a periodic source workspace archive without build output or toolchains. Both use zstd compression with gzip fallback, SHA-256 manifests, mtime/size caching, delta archives for changed files, deletion tombstones, and automatic generation rollover after 10 deltas. A box-side watch loop keeps backups running while CelStudio is closed, and legacy v1/v2/v3 checkpoints still restore.
 - **Faster previous-version restore:** Kaggle output restore skips regenerable browser, pip, apt and Python cache directories and downloads remaining files in parallel with retries.
 
 ### Changed
-- New KCT baseline from `CelSuite KCT NEW.tar.xz`: Tailscale provider and session reliability fixes (session-scoped READY lines, upload/ConcurrencyViolation handling, legacy SSH config cleanup, preserved GetKernel source blob, persistent consoles).
+- New KCT baseline from `CelSuite KCT NEW.tar.xz` and `CelSuite KCT NEWER.tar.xz`: Tailscale provider and session reliability fixes (session-scoped READY lines, upload/ConcurrencyViolation handling, legacy SSH config cleanup, preserved GetKernel source blob, persistent consoles) plus the split core/workspace box-side checkpoint loop.
 - Android versionCode 21 / v2612.19.2, PC v2612.19.2.
 - Cellium click-to-dismiss animated KCT toast behavior preserved.
 
