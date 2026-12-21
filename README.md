@@ -43,8 +43,9 @@ All desktop packages and mobile clients are published on the Releases tab. Sourc
 | 🐧 **Linux** | Standalone Folder | `.7z` | Ultra LZMA2 | Linux distribution with all bundled Qt and ONNX shared libraries |
 | 🐧 **Linux** | Standalone Folder | `.zip` | Standard Deflate | Standard portable distribution folder |
 | 🐧 **Linux** | Portable Single-File | `.bin` | Portable Onefile | `chmod +x` and launch directly |
+| 🐧 **Linux PC** | Portable AppImage | `.AppImage` | Single File | Native PySide6 desktop build with bundled Qt/Python and avatar archive (`chmod +x` and launch) |
 
-Current attached Android release: `v2612.19.4` split APKs for `arm64-v8a`, `armeabi-v7a`, `x86_64` and `x86` (versionCode 23).
+Current attached release assets: `v2612.19.4` split APKs for `arm64-v8a`, `armeabi-v7a`, `x86_64` and `x86` (versionCode 23), plus `CelSuite.Cellium-v2612.19.4-Linux-x86_64.AppImage` for Linux PC (`chmod +x` and launch).
 
 ---
 
@@ -91,9 +92,10 @@ User Voice / Text Input                       Cellium Core Engine
 2. Install the APK on your device (grant microphone and overlay permissions).
 3. Enter your API key in **Model Hub** or message `/key <gemini_api_key>` in chat.
 
-### 💻 PC Setup (Windows / Linux):
-1. Download and extract the latest Windows or Linux build from the Releases page.
-2. Launch `Cellium.exe` (Windows) or `./Cellium` (Linux).
+### 💻 PC Setup (Linux):
+1. Download `CelSuite.Cellium-v2612.19.4-Linux-x86_64.AppImage` from the Releases page.
+2. Make it executable and launch: `chmod +x CelSuite.Cellium-v2612.19.4-Linux-x86_64.AppImage && ./CelSuite.Cellium-v2612.19.4-Linux-x86_64.AppImage`.
+3. Pick a model/provider in Model Hub, then chat or start Live Mode.
 3. Chat, customize your avatar, or switch to Live Call mode.
 
 ---
